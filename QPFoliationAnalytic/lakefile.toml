@@ -1,0 +1,21 @@
+name = "QPFoliationAnalytic"
+version = "0.1.0"
+defaultTargets = ["QPFoliationAnalytic"]
+# Share the already downloaded packages (Mathlib, TauCeti, ...) of the PaperLib checkout.
+packagesDir = "../deps/formal-papers/.lake/packages"
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "FormalPapers"
+path = "../deps/formal-papers"
+
+[[require]]
+name = "QPFoliation"
+path = "../QPFoliation"
+
+[[lean_lib]]
+name = "QPFoliationAnalytic"

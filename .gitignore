@@ -1,0 +1,17 @@
+# Lake build output and downloaded packages
+.lake/
+**/.lake/
+
+# PaperLib checkout (cloned separately, see README "Building")
+/deps/
+
+# Template files from `lake new`
+/QPFoliation/.github/
+/QPFoliation/README.md
+
+# Editor and OS files
+*.olean
+*.ilean
+.DS_Store
+*.swp
+*~
